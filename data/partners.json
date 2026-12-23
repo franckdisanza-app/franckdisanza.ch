@@ -1,5 +1,19 @@
 [
   {
+    "name": "Commune de Rolle",
+    "logo": "/images/partenaires/commune-de-rolle.svg",
+    "url": {
+      "fr": "https://www.rolle.ch/",
+      "en": "https://www.rolle.ch/",
+      "de": "https://www.rolle.ch/"
+    },
+    "category": {
+      "fr": "Partenaire officiel",
+      "en": "Official partner",
+      "de": "Offizieller Partner"
+    }
+  },
+  {
     "name": "Unic Talent",
     "logo": "/images/partenaires/unic-talent.png",
     "url": {
